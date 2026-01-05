@@ -1,0 +1,389 @@
+[Script Info]
+Title: English (US)
+Original Script: kadokawapictures  [http://www.crunchyroll.com/user/kadokawapictures]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Default-Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: DefaultLow,Trebuchet MS,24,&H00FFFFFF,&H0000FFFF,&H00000000,&H7F404040,-1,0,0,0,100,100,0,0,1,2,1,2,0020,0020,0010,0
+Style: Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Italics-Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Flashback,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Flashback_Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Narration,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000050,&H00000050,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Flashback - Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Flashback_Italics - Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Show Title,Times New Roman,25,&H00000000,&H0000FFFF,&HFFFFFFFF,&H00EFE8D1,-1,0,0,0,100,100,0,0,1,0,0,5,0020,0035,0030,0
+Style: Ep Title,Georgia,18,&H14EEFDFF,&H008B3081,&H287688B3,&H8D2552C4,-1,0,0,0,95,100,0,0,1,1,1,2,0020,0290,0019,0
+Style: Eyecatch-No,Times New Roman,26,&H0004141A,&H008B3081,&H00C0D1D5,&H20000000,-1,0,0,0,95,100,0,0,1,2,0,8,0030,0030,0030,0
+Style: Eyecatch-small,Times New Roman,18,&H0004141A,&H008B3081,&H00C0D1D5,&H20000000,0,0,0,0,95,100,0,0,1,2,0,2,0030,0030,0030,0
+Style: White-Standard,Arial,25,&H00FFFFFF,&H0000FFFF,&H30000000,&H79000000,-1,0,0,0,100,100,0,0,1,1,1,2,0020,0020,0070,0
+Style: Black-Standard,Arial,15,&H00000000,&H0000FFFF,&HADDFECE6,&H9A000000,0,0,0,0,100,100,0,0,1,0,0,8,0020,0020,0020,0
+Style: Generic,Arial,24,&H14000000,&H008B3081,&H28FFFFFF,&H20000000,-1,0,0,0,100,100,1,0,1,2,0,8,0020,0020,0115,0
+Style: OS,Arial,18,&H00FFFFFF,&H0000FFFF,&H00000000,&H7F404040,-1,0,0,0,100,100,0,0,1,2,1,8,0001,0001,0015,0
+Style: Poetry,Georgia,30,&H00313023,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,3,0030,0030,0030,1
+Style: Menu-7-BOX,Times New Roman,12,&H00292A26,&H0000FFFF,&H00FFFFFF,&H7FFFFFFF,-1,0,0,0,100,110,0,0,3,0,0,7,0024,0020,0020,0
+Style: Menu-7-words-white,Arial,14,&H00F8F1F2,&H0000FFFF,&H2B382F1E,&H7F404040,-1,0,0,0,95,120,0,0,1,0,0,7,0030,0030,0030,0
+Style: Menu-7-words-red,Arial,14,&H003324BA,&H0000FFFF,&H2B382F1E,&H7F404040,-1,0,0,0,95,120,0,0,1,0,0,7,0030,0030,0030,0
+Style: Menu-8-words-white,Arial,14,&H00F8F1F2,&H0000FFFF,&H2B382F1E,&H7F404040,-1,0,0,0,95,120,0,0,1,0,0,8,0030,0030,0030,0
+Style: Menu-9-words-white,Arial,14,&H00F8F1F2,&H0000FFFF,&H2B382F1E,&H7F404040,-1,0,0,0,95,120,0,0,1,0,0,9,0030,0030,0030,0
+Style: Menu-1-BOX,Times New Roman,12,&H2C382F1E,&H0000FFFF,&H2B382F1E,&H7F404040,-1,0,0,0,100,110,0,0,3,4,0,1,0020,0020,0060,0
+Style: Location-boxed,Arial,14,&H0074D8F5,&H0000FFFF,&H002A2255,&H7F404040,-1,0,0,0,95,120,0,0,3,2,0,8,0030,0030,0030,0
+Style: Location,Arial,14,&H0074D8F5,&H0000FFFF,&H002A2255,&H7F404040,-1,0,0,0,95,120,0,0,1,0,0,8,0030,0030,0030,0
+Style: River,Georgia,30,&H184C4D46,&H000000FF,&H1B8B9493,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,9,0030,0030,0030,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 1,0:00:01.81,0:00:03.77,Menu-7-words-white,SIGN,0000,0000,0000,,{\fade(520,400)\fs24\an2\pos(320,285)\bord2\c&H262B2A&\1a&H00&\\3c&HFFFFFF&}Zauberberg
+Dialogue: 0,0:00:01.85,0:00:03.77,Menu-7-BOX,Scroll,0000,0000,0000,,{\bord0\p1\fad(500,500)\c&H262B2A&\1a&H00&\pos(208,253)}m 0 0 l 220 0 220 35 0 35
+Dialogue: 0,0:00:05.31,0:00:08.44,Generic,SIGN,0000,0000,0000,,{\fade(500,1000)\fs18\pos(195,295)\3a&H45&}Sontag
+Dialogue: 0,0:00:05.31,0:00:08.44,Generic,SIGN,0000,0000,0000,,{\fade(500,1000)\fs18\pos(453,295)\3a&H45&}Region
+Dialogue: 0,0:00:11.82,0:00:14.20,Generic,SIGN,0000,0000,0000,,{\fade(400,1)\fs12\c&H58DFEF&\bord0\pos(320,258)}Papal               State\N\N\N\N\NWeiß Cathedral
+Dialogue: 0,0:00:24.29,0:00:27.57,Default,WOLFF,0000,0000,0000,,Ah, Ms. Ysha. You've arrived.
+Dialogue: 0,0:00:27.57,0:00:28.61,Default,WOLFF,0000,0000,0000,,Hey.
+Dialogue: 0,0:00:28.61,0:00:29.66,Default,YSHA,0000,0000,0000,,Wolff.
+Dialogue: 0,0:00:30.11,0:00:32.18,Default,YSHA,0000,0000,0000,,You're drinking again, aren't you?
+Dialogue: 0,0:00:32.18,0:00:35.00,Default,WOLFF,0000,0000,0000,,How could I not?
+Dialogue: 0,0:00:38.50,0:00:41.94,Default,WOLFF,0000,0000,0000,,You're lucky demis live in your jurisdiction.
+Dialogue: 0,0:00:41.94,0:00:45.62,Default,WOLFF,0000,0000,0000,,I'm living in a nightmare because I \Nhave to deal with dwarves every day.
+Dialogue: 0,0:00:45.62,0:00:48.44,Default,WOLFF,0000,0000,0000,,Their body odor is horrendous.
+Dialogue: 0,0:00:48.44,0:00:49.87,Default,ELTON,0000,0000,0000,,That's enough.
+Dialogue: 0,0:00:50.66,0:00:56.57,Default,ELTON,0000,0000,0000,,You shouldn't make such speciesest remarks \Nin the papal state, Bishop Wolff.
+Dialogue: 0,0:00:56.57,0:00:59.16,Default,WOLFF,0000,0000,0000,,Forgive me.
+Dialogue: 0,0:00:59.16,0:01:03.53,Default,WOLFF,0000,0000,0000,,Not only are you the first non-elf \Nto be appointed a priest,
+Dialogue: 0,0:01:03.53,0:01:06.82,Default,WOLFF,0000,0000,0000,,but you've achieved the rank \Nof archbishop, sir goblin.
+Dialogue: 0,0:01:07.16,0:01:09.46,Default,ELTON,0000,0000,0000,,A person's species is irrelevant.
+Dialogue: 0,0:01:09.46,0:01:13.42,Default,ELTON,0000,0000,0000,,In fact, there are plenty of elves who \Nact in a manner unbecoming of elves.
+Dialogue: 0,0:01:13.98,0:01:17.00,Default,WOLFF,0000,0000,0000,,Well, now you've pissed me off.
+Dialogue: 0,0:01:17.00,0:01:20.50,Default,WOLFF,0000,0000,0000,,You wanna swap jurisdictions \Nwith me, archbishop goblin?!
+Dialogue: 0,0:01:20.50,0:01:23.61,Default,WOLFF,0000,0000,0000,,You're lucky yours is always so peaceful!
+Dialogue: 0,0:01:23.61,0:01:26.89,Default,ELTON,0000,0000,0000,,It is the boon of the people's faith \Nand the queen's favor.
+Dialogue: 0,0:01:26.89,0:01:29.89,Default,ELTON,0000,0000,0000,,Perhaps you should try mending your ways.
+Dialogue: 0,0:01:31.01,0:01:32.35,Default,MILLER,0000,0000,0000,,Looks like everyone's here.
+Dialogue: 0,0:01:32.36,0:01:36.99,Location-boxed,SIGN,0000,0000,0000,,{\fs12\fscx120\c&H163143&\3c&H163143&\pos(500,48)}Sontag Region\NWeiß Cathedral\NCardinal Miller
+Dialogue: 1,0:01:32.36,0:01:36.99,Location-boxed,SIGN,0000,0000,0000,,{\fs12\c&H58DFEF&\\3c&H163143&\pos(510,48)}Sontag Region\NWeiß Cathedral\NCardinal Miller
+Dialogue: 0,0:01:32.60,0:01:34.14,Default,YSHA,0000,0000,0000,,Cardinal Miller.
+Dialogue: 0,0:01:34.14,0:01:36.40,Default,MILLER,0000,0000,0000,,Take your seats.
+Dialogue: 0,0:02:58.91,0:03:02.41,Show Title,,0000,0000,0000,,{\fad(200,1)\clip(35,150,96,220)\t(22,2200,\clip(35,150,545,220))}No Longer Allowed               in Another World
+Dialogue: 0,0:03:02.41,0:03:03.71,Show Title,,0000,0000,0000,,[ No Longer Allowed               in Another World ]
+Dialogue: 0,0:03:03.71,0:03:06.96,Show Title,,0000,0000,0000,,[ No Longer Allowed               in {\c&H263CCF&}Another{\c&H000000&} World ]
+Dialogue: 0,0:03:07.78,0:03:11.63,Default,MILLER,0000,0000,0000,,Forgive me for summoning you \Nwhen you're all so busy.
+Dialogue: 0,0:03:11.63,0:03:17.40,Default,MILLER,0000,0000,0000,,I'd like to begin by having each region \Nmake their report, but first...
+Dialogue: 0,0:03:27.51,0:03:29.62,Default,ARIA,0000,0000,0000,,Ow...
+Dialogue: 0,0:03:31.21,0:03:34.31,Default,ARIA,0000,0000,0000,,S-Sorry I'm late!
+Dialogue: 0,0:03:36.49,0:03:38.78,Default,MILLER,0000,0000,0000,,This is your first time meeting \None another, is it not?
+Dialogue: 0,0:03:38.78,0:03:41.94,Default,MILLER,0000,0000,0000,,She's the new bishop of Ersten Temple.
+Dialogue: 0,0:03:42.59,0:03:49.15,Default,MILLER,0000,0000,0000,,Please introduce yourselves \Nas you make your reports.
+Dialogue: 0,0:03:50.20,0:03:51.92,Default-Top,ARIA,0000,0000,0000,,It's nice to meet all of you.
+Dialogue: 0,0:03:51.92,0:03:54.05,Default-Top,ARIA,0000,0000,0000,,I am Bishop Annette's replacement.
+Dialogue: 0,0:03:51.96,0:03:59.38,Location-boxed,SIGN,0000,0000,0000,,{\fade(250,1)\fs15\c&H58DFEF&\3c&H0A1C4F&\pos(524.015,248.825)}Deanstark Region\NErsten Temple\NBishop Aria
+Dialogue: 0,0:03:54.05,0:03:56.81,Default-Top,ARIA,0000,0000,0000,,I am Aria of Ersten Temple.
+Dialogue: 0,0:03:56.81,0:03:59.38,Default-Top,ARIA,0000,0000,0000,,Though I lack experience, \NI appreciate your support.
+Dialogue: 0,0:03:59.38,0:04:02.10,Default,MILLER,0000,0000,0000,,Do you have any information to share?
+Dialogue: 0,0:04:02.10,0:04:06.81,Default,ARIA,0000,0000,0000,,Deanstark, the Holy Land of Mountains \Nand Flames, has nothing to report.
+Dialogue: 0,0:04:06.81,0:04:10.96,Default,MILLER,0000,0000,0000,,I heard Charlotte, the daughter of the \NKing of Roth, has inherited the throne.
+Dialogue: 0,0:04:11.29,0:04:16.06,Default,ARIA,0000,0000,0000,,Oh, right! I'm sorry!
+Dialogue: 0,0:04:14.57,0:04:17.05,Italics,YSHA/ID,0000,0000,0000,,Is this girl okay?
+Dialogue: 0,0:04:17.05,0:04:19.53,Default,ARIA,0000,0000,0000,,Uh, um...
+Dialogue: 0,0:04:20.09,0:04:24.04,Default,ELTON,0000,0000,0000,,I am Elton, archbishop of Vierten Temple.
+Dialogue: 0,0:04:23.32,0:04:26.74,Location-boxed,SIGN,0000,0000,0000,,{\fade(350,1)\fs16\c&H58DFEF&\3c&H444A10&\pos(126.409,61.007)}Mittwoch Region\NVierten Temple\NArchbishop Elton
+Dialogue: 0,0:04:24.04,0:04:26.74,Default,ELTON,0000,0000,0000,,It is a pleasure to meet you, Lady Aria.
+Dialogue: 0,0:04:27.26,0:04:32.59,Default,ELTON,0000,0000,0000,,Peace and calm continue to prevail in \Nmy jurisdiction of the Mittwoch Region,
+Dialogue: 0,0:04:32.59,0:04:34.73,Default,ELTON,0000,0000,0000,,the Holy Land of Lakes and Water.
+Dialogue: 0,0:04:34.73,0:04:36.96,Default,ELTON,0000,0000,0000,,We are not experiencing any problems.
+Dialogue: 0,0:04:36.96,0:04:40.67,Default,ELTON,0000,0000,0000,,It is proof of the Pope's authority.
+Dialogue: 0,0:04:42.21,0:04:45.97,Default,ELTON,0000,0000,0000,,By the way, Bishop Aria, \Ntardiness is strictly prohibited.
+Dialogue: 0,0:04:45.97,0:04:46.68,Default,ARIA,0000,0000,0000,,Right!
+Dialogue: 0,0:04:46.97,0:04:49.85,Default-Top,WOLFF,0000,0000,0000,,I'm Wolff from Dritten Temple.
+Dialogue: 0,0:04:49.35,0:04:51.52,Location-boxed,SIGN,0000,0000,0000,,{\fade(300,1)\fs16\c&H58DFEF&\3c&H272D36&\pos(503.015,241.581)}Samstag Region\NDritten Temple\NBishop Wolff
+Dialogue: 0,0:04:49.85,0:04:51.51,Default-Top,WOLFF,0000,0000,0000,,Nice to meet you, newbie.
+Dialogue: 0,0:04:52.02,0:04:56.46,Default,WOLFF,0000,0000,0000,,My jurisdiction of Samstag, \Nthe Holy Land of Deserts and Earth,
+Dialogue: 0,0:04:56.46,0:05:00.73,Default,WOLFF,0000,0000,0000,,is way out in the sticks, \Nbut we're managing all right.
+Dialogue: 0,0:05:00.73,0:05:04.59,Default,MILLER,0000,0000,0000,,I hear there are frequent \Nconflicts between the dwarves.
+Dialogue: 0,0:05:04.59,0:05:06.65,Default,WOLFF,0000,0000,0000,,It's an everyday occurrence.
+Dialogue: 0,0:05:06.65,0:05:09.11,Default,WOLFF,0000,0000,0000,,They even hit me when I tried to mediate.
+Dialogue: 0,0:05:10.46,0:05:12.45,Default,YSHA,0000,0000,0000,,I am Ysha of Zweiden Temple.
+Dialogue: 0,0:05:12.45,0:05:14.91,Location-boxed,SIGN,0000,0000,0000,,{\fs15\fscx110\c&H2EA334&\3c&H2EA334&\pos(150.409,259.392)}Donnerstag Region\NZweiden Temple\NBishop Ysha
+Dialogue: 1,0:05:12.45,0:05:14.91,Location-boxed,SIGN,0000,0000,0000,,{\fs15\c&H58DFEF&\3c&H2EA334&\pos(150.409,259.392)}Donnerstag Region\NZweiden Temple\NBishop Ysha
+Dialogue: 0,0:05:12.75,0:05:14.91,Default-Top,YSHA,0000,0000,0000,,It's nice to meet you, Bishop Aria.
+Dialogue: 0,0:05:15.62,0:05:20.56,Default,YSHA,0000,0000,0000,,Several days ago in my jurisdiction of \NDonnerstag, the Holy Land of Forests and Wind,
+Dialogue: 0,0:05:20.56,0:05:27.63,Default,YSHA,0000,0000,0000,,an Other Worlder went on a rampage \Nand destroyed half the town of Veil.
+Dialogue: 0,0:05:28.02,0:05:29.91,Default,YSHA,0000,0000,0000,,We are currently working \Nto restore the town.
+Dialogue: 0,0:05:31.31,0:05:32.84,Default,MILLER,0000,0000,0000,,An Other Worlder, eh?
+Dialogue: 0,0:05:33.18,0:05:38.56,Default,MILLER,0000,0000,0000,,I actually summoned you here today \Nto discuss the Other Worlders.
+Dialogue: 0,0:05:38.83,0:05:41.06,Default,MILLER,0000,0000,0000,,As I informed you in my message,
+Dialogue: 0,0:05:41.06,0:05:44.77,Default,MILLER,0000,0000,0000,,the Wrathful Dark Lord was defeated \Nby a group of Other Worlders.
+Dialogue: 0,0:05:45.22,0:05:50.15,Default,MILLER,0000,0000,0000,,In light of this, the Pope has \Ndecided to seal the magic circles
+Dialogue: 0,0:05:50.15,0:05:54.24,Default,MILLER,0000,0000,0000,,connecting our world to others and \Ncease summoning Other Worlders.
+Dialogue: 0,0:05:54.55,0:05:58.89,Default,ELTON,0000,0000,0000,,I'm glad the battle against the \Ndetestable Dark Lord has ended.
+Dialogue: 0,0:05:58.89,0:06:05.22,Default,WOLFF,0000,0000,0000,,Good grief. We're finally free from \Nlooking after those addled Other Worlders.
+Dialogue: 0,0:06:06.58,0:06:08.68,Default,MILLER,0000,0000,0000,,Getting down to business...
+Dialogue: 0,0:06:13.88,0:06:18.05,Default,MILLER,0000,0000,0000,,The seven Other Worlders who \Ndefeated the Wrathful Dark Lord
+Dialogue: 0,0:06:18.05,0:06:22.56,Default,MILLER,0000,0000,0000,,have claimed the Dark Lord's \Nlands and become its new rulers.
+Dialogue: 0,0:06:23.77,0:06:24.74,Default,YSHA,0000,0000,0000,,What?!
+Dialogue: 0,0:06:24.74,0:06:30.45,Default,MILLER,0000,0000,0000,,And just recently, the Pope received \Na declaration from those seven.
+Dialogue: 0,0:06:30.79,0:06:32.38,Default,MILLER,0000,0000,0000,,They claimed,
+Dialogue: 0,0:06:32.38,0:06:36.40,Default,MILLER,0000,0000,0000,,"With our might, we shall transform all \Nthe lands of Zauberberg into a utopia."
+Dialogue: 0,0:06:36.40,0:06:39.68,Default,ELTON,0000,0000,0000,,H-How dare they?!
+Dialogue: 0,0:06:39.68,0:06:41.63,Default,WOLFF,0000,0000,0000,,I don't like the sound of that.
+Dialogue: 0,0:06:41.63,0:06:43.33,Default,YSHA,0000,0000,0000,,What did the Pope say?
+Dialogue: 0,0:06:43.33,0:06:47.13,Default,MILLER,0000,0000,0000,,The Pope is greatly distressed.
+Dialogue: 0,0:06:47.13,0:06:48.75,Default,MILLER,0000,0000,0000,,But of course he is.
+Dialogue: 0,0:06:48.75,0:06:54.31,Default,MILLER,0000,0000,0000,,The Pope believed the Other Worlders \Nwere angels sent to save our world
+Dialogue: 0,0:06:54.31,0:06:57.49,Default,MILLER,0000,0000,0000,,and freely gave his love to them.
+Dialogue: 0,0:06:57.49,0:07:02.36,Default,MILLER,0000,0000,0000,,These people he considered his own children \Nhave now bared their fangs against him.
+Dialogue: 0,0:07:02.80,0:07:06.67,Default,MILLER,0000,0000,0000,,Either way, we should consider \Nthis a declaration of war
+Dialogue: 0,0:07:06.67,0:07:10.25,Default,MILLER,0000,0000,0000,,against the world's church of Hellsehen.
+Dialogue: 0,0:07:11.05,0:07:18.39,Default,MILLER,0000,0000,0000,,The seven archangels who saved the world \Nhave become seven fallen angels threatening it.
+Dialogue: 0,0:07:18.39,0:07:22.02,Default,MILLER,0000,0000,0000,,At the same time, we must not \Nignore the fallen Other Worlders
+Dialogue: 0,0:07:22.02,0:07:25.16,Default,MILLER,0000,0000,0000,,who have begun causing \Nchaos in each region.
+Dialogue: 0,0:07:25.57,0:07:31.63,Default,MILLER,0000,0000,0000,,Waldelia, the daughter of the Wrathful \NDark Lord who disappeared from his castle,
+Dialogue: 0,0:07:31.63,0:07:33.58,Default,MILLER,0000,0000,0000,,cannot be overlooked, either.
+Dialogue: 0,0:07:34.64,0:07:39.39,Default,MILLER,0000,0000,0000,,Ladies and gentlemen, \NZauberberg has entered a new era.
+Dialogue: 0,0:07:39.76,0:07:45.36,Default,MILLER,0000,0000,0000,,And it is our mission to overcome these \Ndifficulties and protect the peace.
+Dialogue: 0,0:07:45.36,0:07:49.71,Default,WOLFF,0000,0000,0000,,The Seven Fallen Angels, fallen Other \NWorlders, and the Dark Lord's daughter.
+Dialogue: 0,0:07:49.71,0:07:51.93,Default,WOLFF,0000,0000,0000,,We've a mountain of problems to deal with.
+Dialogue: 0,0:07:51.93,0:07:55.18,Default,ELTON,0000,0000,0000,,I never thought the Other Worlders \Nwould become our enemies.
+Dialogue: 0,0:07:55.18,0:07:58.83,Default,WOLFF,0000,0000,0000,,If they work together, they'll become a \Nfar bigger problem than the Dark Lord.
+Dialogue: 0,0:07:58.83,0:08:04.05,Default,ARIA,0000,0000,0000,,But how are we meant to fight \Nsuch powerful people?
+Dialogue: 0,0:08:12.20,0:08:16.15,Default,YSHA,0000,0000,0000,,There may be a way to defeat \Nthe Other Worlders.
+Dialogue: 0,0:08:16.51,0:08:17.95,Default,MILLER,0000,0000,0000,,Bishop Ysha?
+Dialogue: 0,0:08:17.95,0:08:20.93,Default,YSHA,0000,0000,0000,,I met a certain Other Worlder in Veil.
+Dialogue: 0,0:08:21.41,0:08:26.94,Default,YSHA,0000,0000,0000,,He used his Gift to send an Other \NWorlder back to his own world.
+Dialogue: 0,0:08:26.94,0:08:27.96,Default,MILLER,0000,0000,0000,,What?!
+Dialogue: 0,0:08:27.96,0:08:30.91,Default,ELTON,0000,0000,0000,,Such a power exists?
+Dialogue: 0,0:08:31.90,0:08:37.49,Default,YSHA,0000,0000,0000,,With his Gift, we may be able to send the \NOther Worlders back to their home worlds.
+Dialogue: 0,0:08:37.98,0:08:40.90,Default,POPE,0000,0000,0000,,Is this true,
+Dialogue: 0,0:08:42.31,0:08:44.78,Default,POPE,0000,0000,0000,,Ysha, my friend?
+Dialogue: 0,0:08:45.95,0:08:47.29,Default,YSHA,0000,0000,0000,,Your Holiness!
+Dialogue: 0,0:08:49.58,0:08:54.75,Default,POPE,0000,0000,0000,,That angel may be our ray of hope.
+Dialogue: 0,0:08:55.54,0:08:59.40,Default,POPE,0000,0000,0000,,Will you tell me more \Nabout him, Bishop Ysha?
+Dialogue: 0,0:09:23.74,0:09:26.84,Default,TUXEDO,0000,0000,0000,,Are you thinking about your beloved again?
+Dialogue: 0,0:09:43.19,0:09:48.07,Default,TUXEDO,0000,0000,0000,,Our allies have departed for various lands.
+Dialogue: 0,0:09:52.37,0:09:58.05,Default,TUXEDO,0000,0000,0000,,We shall remain here and observe \Nwhat's in store for this world.
+Dialogue: 0,0:10:08.40,0:10:11.82,Default,ANNETTE,0000,0000,0000,,Let's spend the night here \Nbefore we enter Grün.
+Dialogue: 0,0:10:12.74,0:10:15.51,Default,TAMA,0000,0000,0000,,Finally, we get to sleep in beds!
+Dialogue: 0,0:10:17.17,0:10:22.21,Italics-Top,SYSTEM,0000,0000,0000,,Due to diligent training, \NTama (Temp) has risen to level 17.
+Dialogue: 0,0:10:23.31,0:10:25.86,Default,TAMA,0000,0000,0000,,Who levels up from dragging a coffin?
+Dialogue: 0,0:10:26.53,0:10:28.44,Default,ANNETTE,0000,0000,0000,,You have Sensei to thank for that.
+Dialogue: 0,0:10:28.74,0:10:30.73,Default,ANNETTE,0000,0000,0000,,Now, where is the inn?
+Dialogue: 0,0:10:30.73,0:10:32.89,Default,NIR,0000,0000,0000,,There's an inn at the end of this road.
+Dialogue: 0,0:10:34.60,0:10:36.06,Default,NIR,0000,0000,0000,,That way.
+Dialogue: 0,0:10:36.06,0:10:38.31,Default,ANNETTE,0000,0000,0000,,Why, thank you.
+Dialogue: 0,0:10:39.41,0:10:41.72,Default,NIR,0000,0000,0000,,Are you travelers?
+Dialogue: 0,0:10:41.72,0:10:45.22,Default,NIR,0000,0000,0000,,Interested in some information that \Nwill help you on your adventures?
+Dialogue: 0,0:10:46.38,0:10:50.27,Eyecatch-No,TITLE,0000,0000,0000,,{\fad(800,200)}No Longer Allowed in Another World
+Dialogue: 0,0:10:46.89,0:10:50.27,Eyecatch-small,SIGN,0000,0000,0000,,{\fad(700,200)\pos(350,239)}I Am Someone\N Who Wishes \Nto Die, Not \Na Corpse \NThat's Already \NDead
+Dialogue: 0,0:10:50.27,0:10:51.10,Eyecatch-small,SIGN,0000,0000,0000,,{\fad(700,1)\c&HF4FF3F&\3c&HB87D26&\3a&H23&\pos(350,239)}I Am Someone\N Who Wishes \Nto Die, Not \Na Corpse \NThat's Already \NDead
+Dialogue: 0,0:10:50.27,0:10:51.14,Eyecatch-No,TITLE,0000,0000,0000,,{\fad(600,1)\c&HF4FF3F&\3c&HB87D26&\3a&H23&}No Longer Allowed in Another World
+Dialogue: 0,0:10:51.10,0:10:51.14,Eyecatch-small,SIGN,0000,0000,0000,,{\c&HF4FF3F&\3c&HB87D26&\3a&H23&\pos(350,239)\clip(m 287 187 l 331 199 331 214 348 222 362 208 367 196 484 201 416 244 289 246)}I Am Someone\N Who Wishes \Nto Die, Not \Na Corpse \NThat's Already \NDead
+Dialogue: 0,0:10:51.14,0:10:51.18,Eyecatch-No,TITLE,0000,0000,0000,,{\c&HF4FF3F&\3c&HB87D26&\3a&H23&\clip(m 107 17 l 512 17 438 82 107 74)}No Longer Allowed in Another World
+Dialogue: 0,0:10:51.14,0:10:51.18,Eyecatch-small,SIGN,0000,0000,0000,,{\c&HF4FF3F&\3c&HB87D26&\3a&H23&\pos(350,239)\clip(m 292 191 l 316 196 321 229 362 239 376 212 367 196 411 198 416 244 289 246)}I Am Someone\N Who Wishes \Nto Die, Not \Na Corpse \NThat's Already \NDead
+Dialogue: 0,0:10:51.19,0:10:51.23,Eyecatch-No,TITLE,0000,0000,0000,,{\c&HF4FF3F&\3c&HB87D26&\3a&H23&\clip(m 107 17 l 471 18 438 82 412 82 365 24 306 29 287 78 107 74)}No Longer Allowed in Another World
+Dialogue: 0,0:10:51.23,0:10:51.31,Eyecatch-No,TITLE,0000,0000,0000,,{\c&HF4FF3F&\3c&HB87D26&\3a&H23&\clip(120,13,264,66)}No Longer Allowed in Another World
+Dialogue: 0,0:10:51.31,0:10:51.35,Eyecatch-No,TITLE,0000,0000,0000,,{\c&HF4FF3F&\3c&HB87D26&\3a&H23&\clip(102,5,222,72)}No Longer Allowed in Another World
+Dialogue: 0,0:10:53.89,0:10:56.45,Default,TAMA,0000,0000,0000,,Hero Introduction Service?
+Dialogue: 0,0:10:56.45,0:10:59.86,Default,NIR,0000,0000,0000,,Yeah, also known as the Other \NWorlder Dispatch Service.
+Dialogue: 0,0:10:59.86,0:11:01.17,Default,TAMA,0000,0000,0000,,What is that?
+Dialogue: 0,0:11:01.17,0:11:09.21,Generic,NIR,0000,0000,0000,,{\pos(256,64)\fs20\3c&HDFDFE0&}HERO
+Dialogue: 0,0:11:01.52,0:11:05.01,Default,NIR,0000,0000,0000,,Other Worlders are assigned to accompany \Nparties that lack confidence in their skills,
+Dialogue: 0,0:11:05.01,0:11:07.61,Default,NIR,0000,0000,0000,,providing them with a safe \Nand comfortable journey.
+Dialogue: 0,0:11:07.61,0:11:09.17,Default,NIR,0000,0000,0000,,I came up with the business idea.
+Dialogue: 0,0:11:09.50,0:11:12.57,Default,TAMA,0000,0000,0000,,Uh... Other Worlders?
+Dialogue: 0,0:11:12.98,0:11:15.51,Default,NIR,0000,0000,0000,,What's with the reaction?
+Dialogue: 0,0:11:15.51,0:11:18.00,Default,NIR,0000,0000,0000,,Other Worlders are heroes \Nwho will save our world.
+Dialogue: 0,0:11:18.00,0:11:19.23,Default,NIR,0000,0000,0000,,Don't you know that?
+Dialogue: 0,0:11:20.73,0:11:23.67,Default,NIR,0000,0000,0000,,Well? Act now, and I'll introduce \Nyou to an Other Worlder
+Dialogue: 0,0:11:23.67,0:11:26.38,Default,NIR,0000,0000,0000,,I can vouch for personally \Nfor just 40,000 jenico.
+Dialogue: 0,0:11:26.38,0:11:29.84,Default,TAMA,0000,0000,0000,,Sorry, ask someone else. \NWe don't have that much—
+Dialogue: 0,0:11:30.06,0:11:32.33,Default,ANNETE,0000,0000,0000,,We'd like one valiant warrior, please.
+Dialogue: 0,0:11:32.33,0:11:34.04,Default,TAMA,0000,0000,0000,,Hey, what do you think you're doing?!
+Dialogue: 0,0:11:34.04,0:11:36.91,Default,TAMA,0000,0000,0000,,We're talking 40,000 here! \NDon't you understand that?!
+Dialogue: 0,0:11:36.91,0:11:39.79,Default,ANNETTE,0000,0000,0000,,A small price to pay for Sensei's safety.
+Dialogue: 0,0:11:41.75,0:11:44.21,Default,NIR,0000,0000,0000,,A life is priceless.
+Dialogue: 0,0:11:44.46,0:11:50.11,Default,NIR,0000,0000,0000,,This dead man is probably wishing for \Nyour safety from beyond the grave.
+Dialogue: 0,0:11:50.11,0:11:56.12,Default,NIR,0000,0000,0000,,He'd be smiling up in heaven if he \Nknew a hero were accompanying you.
+Dialogue: 0,0:11:56.12,0:11:58.20,Default,SENSEI,0000,0000,0000,,Sorry I'm still alive.
+Dialogue: 0,0:12:01.37,0:12:03.67,Default,NIR,0000,0000,0000,,Th-The corpse spoke?!
+Dialogue: 0,0:12:03.67,0:12:09.24,Default,SENSEI,0000,0000,0000,,How rude. I am someone who wishes to die, \Nnot a corpse that's already dead.
+Dialogue: 0,0:12:13.69,0:12:17.37,Default,TAMA,0000,0000,0000,,Despite how he seems, \NSensei is a hero, as well.
+Dialogue: 0,0:12:17.37,0:12:19.50,Default,NIR,0000,0000,0000,,What are you talking about?
+Dialogue: 0,0:12:19.50,0:12:23.55,Default,NIR,0000,0000,0000,,Heroes don't have faces that \Nlook like verdigris on a sword.
+Dialogue: 0,0:12:23.55,0:12:26.29,Default,SENSEI,0000,0000,0000,,I hate those kinds of \Ndescriptive expressions.
+Dialogue: 0,0:12:26.92,0:12:29.06,Default,NIR,0000,0000,0000,,In any case...
+Dialogue: 0,0:12:30.38,0:12:31.70,Default,NIR,0000,0000,0000,,I'm Nir!
+Dialogue: 0,0:12:31.70,0:12:34.97,Default,NIR,0000,0000,0000,,I'll bring you a real adventurer, \Nso wait for me at the inn!
+Dialogue: 0,0:12:34.97,0:12:37.11,Default,ANNETTE,0000,0000,0000,,Thank you!
+Dialogue: 0,0:12:37.97,0:12:40.99,Default,TAMA,0000,0000,0000,,If a valiant warrior is joining our party,
+Dialogue: 0,0:12:40.99,0:12:45.12,Default,TAMA,0000,0000,0000,,we'll finally be freed \Nfrom dragging his coffin.
+Dialogue: 0,0:12:45.44,0:12:47.67,Default,ANNETTE,0000,0000,0000,,What? I'm not letting \Nanyone else take this job.
+Dialogue: 0,0:12:47.67,0:12:49.92,Default,TAMA,0000,0000,0000,,You {\i1}want{\i0} to pull that thing?
+Dialogue: 0,0:13:00.12,0:13:02.77,Default,SHOPKEEPER,0000,0000,0000,,Are you staying or not?
+Dialogue: 0,0:13:03.13,0:13:06.96,Default,ANNETTE,0000,0000,0000,,G-Give us a few more minutes. \NWe're waiting for someone.
+Dialogue: 0,0:13:06.96,0:13:10.97,Default,SENSEI,0000,0000,0000,,That boy won't be returning.
+Dialogue: 0,0:13:10.97,0:13:11.67,Default,ANNETTE,0000,0000,0000,,What?
+Dialogue: 0,0:13:12.23,0:13:16.39,Default,SENSEI,0000,0000,0000,,He had the eyes of an adult.
+Dialogue: 0,0:13:16.39,0:13:20.52,Default,SHOPKEEPER,0000,0000,0000,,Are you waiting for a kid named Nir?
+Dialogue: 0,0:13:20.52,0:13:23.64,Default,SHOPKEEPER,0000,0000,0000,,Don't tell me you gave him any money.
+Dialogue: 0,0:13:23.64,0:13:26.60,Default,ANNETTE,0000,0000,0000,,We did. He said he'd introduce us to a hero.
+Dialogue: 0,0:13:27.41,0:13:30.75,Default,SHOPKEEPER,0000,0000,0000,,Again? That's one of his standard methods.
+Dialogue: 0,0:13:30.75,0:13:32.03,Default,TAMA,0000,0000,0000,,Method?
+Dialogue: 0,0:13:32.03,0:13:33.71,Default,ANNETTE,0000,0000,0000,,Y-You mean...
+Dialogue: 0,0:13:33.93,0:13:37.00,Default,SHOPKEEPER,0000,0000,0000,,That kid has never even met an adventurer.
+Dialogue: 0,0:13:37.00,0:13:39.38,Default,SHOPKEEPER,0000,0000,0000,,There's no way he could \Nintroduce you to one.
+Dialogue: 0,0:13:39.38,0:13:42.66,Default,SHOPKEEPER,0000,0000,0000,,You were fooled by Big Mouth Nir.
+Dialogue: 0,0:13:43.33,0:13:48.13,Default,TAMA,0000,0000,0000,,Annette?! Pull yourself together!
+Dialogue: 0,0:13:44.26,0:13:46.55,Default-Top,ANNETTE,0000,0000,0000,,F-Forty thousand...
+Dialogue: 0,0:13:46.55,0:13:48.13,Default-Top,ANNETTE,0000,0000,0000,,Oh, gods...
+Dialogue: 0,0:13:48.57,0:13:49.63,Default,TAMA,0000,0000,0000,,Take deep breaths!
+Dialogue: 0,0:13:49.63,0:13:52.65,Default,TAMA,0000,0000,0000,,Breathe in! And out! And in!
+Dialogue: 0,0:13:52.24,0:13:54.66,Default,SHOPKEEPER,0000,0000,0000,,A-Are you okay?
+Dialogue: 0,0:13:52.65,0:13:55.98,Default,TAMA,0000,0000,0000,,An out! And in! And out!
+Dialogue: 0,0:13:56.51,0:13:59.67,Default,ANNETTE,0000,0000,0000,,Forgive me. I lost my mind for a moment.
+Dialogue: 0,0:13:59.67,0:14:02.50,Default,SENSEI,0000,0000,0000,,So, what's this about Big Mouth Nir?
+Dialogue: 0,0:14:02.50,0:14:03.36,Default,SHOPKEEPER,0000,0000,0000,,Right.
+Dialogue: 0,0:14:03.82,0:14:08.40,Default,SHOPKEEPER,0000,0000,0000,,He's an orphan who started \Nliving in town at some point.
+Dialogue: 0,0:14:08.40,0:14:14.24,Default,SHOPKEEPER,0000,0000,0000,,He makes a living fooling visitors who \Ncome to this town from time to time.
+Dialogue: 0,0:14:14.51,0:14:17.91,Default,SHOPKEEPER,0000,0000,0000,,He doesn't have any adults \Nin his life to scold him.
+Dialogue: 0,0:14:17.91,0:14:20.64,Default,SHOPKEEPER,0000,0000,0000,,He's the town nuisance.
+Dialogue: 0,0:14:20.64,0:14:23.45,Default,SHOPKEEPER,0000,0000,0000,,Sometimes I feel sorry for him.
+Dialogue: 0,0:14:25.81,0:14:32.02,Default,SHOPKEEPER,0000,0000,0000,,Those heroes he talks about must not exist.
+Dialogue: 0,0:14:32.76,0:14:39.94,Default,SHOPKEEPER,0000,0000,0000,,If such great people truly exist, \Nwhy won't they save him?
+Dialogue: 0,0:14:40.22,0:14:45.06,Default,SHOPKEEPER,0000,0000,0000,,How long are they going to \Nlet Nir keep doing that?
+Dialogue: 0,0:15:00.10,0:15:02.63,Default,NIR,0000,0000,0000,,Let go! Let go of me!
+Dialogue: 0,0:15:10.03,0:15:13.30,Default,GLASSES,0000,0000,0000,,Well, well. Looks like you've \Ngot a small fortune saved up.
+Dialogue: 0,0:15:14.03,0:15:15.80,Default,TETSUO,0000,0000,0000,,Lucky us.
+Dialogue: 0,0:15:17.33,0:15:20.03,Default,NIR,0000,0000,0000,,What are you going to do to me?
+Dialogue: 0,0:15:22.75,0:15:25.68,Default,KYOTARO,0000,0000,0000,,What do you think's gonna happen to you?
+Dialogue: 0,0:15:29.13,0:15:33.86,Default,NIR,0000,0000,0000,,My Other Worlder friends won't \Nlet anything happen to me!
+Dialogue: 0,0:15:35.28,0:15:38.33,Default,KYOTARO,0000,0000,0000,,Don't you get it, Big Mouth?
+Dialogue: 0,0:15:41.44,0:15:45.41,Default,KYOTARO,0000,0000,0000,,We're Other Worlders.
+Dialogue: 0,0:15:45.41,0:15:47.81,Default,KYOTARO,0000,0000,0000,,First time seeing an overpowered ability?
+Dialogue: 0,0:15:50.39,0:15:51.77,Default,NIR,0000,0000,0000,,You're kidding, right?
+Dialogue: 0,0:15:51.77,0:15:57.23,Default,KYOTARO,0000,0000,0000,,This is the ultimate weapon that can \Npierce even a dragon's hide, Mad Gear!
+Dialogue: 0,0:15:57.55,0:16:01.30,Default,KYOTARO,0000,0000,0000,,We hear you've been using \Nour name to make a tidy sum.
+Dialogue: 0,0:16:01.30,0:16:03.93,Default,KYOTARO,0000,0000,0000,,You make me wanna barf, \Nyou evil little kid.
+Dialogue: 0,0:16:04.33,0:16:07.02,Default,TETSUO,0000,0000,0000,,And bad boys...
+Dialogue: 0,0:16:07.02,0:16:10.15,Default,GLASSES,0000,0000,0000,,...must be righteously punished.
+Dialogue: 0,0:16:10.47,0:16:16.63,Default,KYOTARO,0000,0000,0000,,You can brag to everyone in the afterlife \Nthat you were killed by a hero.
+Dialogue: 0,0:16:16.63,0:16:19.17,Default,GLASSES,0000,0000,0000,,Begin the countdown! Five...
+Dialogue: 0,0:16:19.82,0:16:24.16,Italics,NIR/ID,0000,0000,0000,,These guys are heroes who \Nwill save our world?
+Dialogue: 0,0:16:24.51,0:16:25.38,Default,GLASSES,0000,0000,0000,,Four...
+Dialogue: 0,0:16:26.88,0:16:27.91,Default,GLASSES,0000,0000,0000,,Three...
+Dialogue: 0,0:16:27.91,0:16:29.71,Italics,NIR/ID,0000,0000,0000,,Figures.
+Dialogue: 0,0:16:29.71,0:16:30.72,Default,KYOTARO,0000,0000,0000,,Two...
+Dialogue: 0,0:16:31.89,0:16:33.69,Default,SENSEI,0000,0000,0000,,You shouldn't lie.
+Dialogue: 0,0:16:36.35,0:16:37.96,Default,TETSUO,0000,0000,0000,,That hurts!
+Dialogue: 0,0:16:37.96,0:16:39.55,Default,GLASSES,0000,0000,0000,,Wh-Who the hell are you?!
+Dialogue: 0,0:16:39.99,0:16:44.28,Default,SENSEI,0000,0000,0000,,People like you shouldn't be called heroes.
+Dialogue: 0,0:16:44.28,0:16:46.23,Default,NIR,0000,0000,0000,,Y-You're...
+Dialogue: 0,0:16:46.85,0:16:53.95,Default,SENSEI,0000,0000,0000,,It's because adults like you lie so \Ncasually that children imitate you.
+Dialogue: 0,0:16:53.95,0:16:55.92,Default,GLASSES,0000,0000,0000,,God Analyze!
+Dialogue: 0,0:16:55.91,0:16:59.12,Menu-7-BOX,SIGN,0000,0000,0000,,{\bord0\p1)\c&H0F1931&\pos(527.667,254.222)}m 0 0 l 90 0 90 20 0 20
+Dialogue: 0,0:16:55.91,0:16:59.12,Menu-7-words-white,SIGN,0000,0000,0000,,{\pos(532,256)\c&HF8F1F2&\1a&H27&}Other Worlder
+Dialogue: 0,0:16:59.72,0:17:01.00,Default,GLASSES,0000,0000,0000,,Boss, this is bad!
+Dialogue: 0,0:17:01.00,0:17:01.74,Default,KYOTARO,0000,0000,0000,,What is it?
+Dialogue: 0,0:17:02.01,0:17:03.72,Default,GLASSES,0000,0000,0000,,He's an Other Worlder, too!
+Dialogue: 0,0:17:03.72,0:17:04.84,Default,NIR,0000,0000,0000,,What?
+Dialogue: 0,0:17:05.71,0:17:11.80,Menu-7-words-white,SIGN BOTTOM,0000,0000,0000,,{\fs9\pos(310.178,295.111)}For Commercial Use\NCalmotin\NSedative
+Dialogue: 0,0:17:06.12,0:17:08.63,Default-Top,GLASSES,0000,0000,0000,,No, wait! I take it back!
+Dialogue: 0,0:17:08.63,0:17:11.79,Default-Top,GLASSES,0000,0000,0000,,Not only does he only have one \Nhit point, he's poisoned, too!
+Dialogue: 0,0:17:12.05,0:17:15.72,Default,GLASSES,0000,0000,0000,,What's he doing? Is he \Non some sketchy drugs?
+Dialogue: 0,0:17:16.38,0:17:18.02,Default,KYOTARO,0000,0000,0000,,You scared us.
+Dialogue: 0,0:17:18.02,0:17:21.06,Default,KYOTARO,0000,0000,0000,,As punishment for scaring some heroes,
+Dialogue: 0,0:17:21.06,0:17:24.98,Default,KYOTARO,0000,0000,0000,,we'll make you suffer like you never \Nhave before, and then kill you!
+Dialogue: 0,0:17:24.98,0:17:29.18,Default,KYOTARO,0000,0000,0000,,Kill you... kill you... kill you...
+Dialogue: 0,0:17:29.18,0:17:31.64,Default,SENSEI,0000,0000,0000,,What did you say?
+Dialogue: 0,0:17:32.64,0:17:34.01,Default,GLASSES,0000,0000,0000,,Boss, this is bad!
+Dialogue: 0,0:17:34.01,0:17:35.46,Default,KYOTARO,0000,0000,0000,,What now?
+Dialogue: 0,0:17:35.87,0:17:39.49,Default,GLASSES,0000,0000,0000,,His vitality is rising like crazy!
+Dialogue: 0,0:17:39.49,0:17:40.45,Default,KYOTARO,0000,0000,0000,,What?!
+Dialogue: 0,0:17:40.45,0:17:42.71,Default,GLASSES,0000,0000,0000,,He's probably in a super excited state!
+Dialogue: 0,0:17:42.71,0:17:44.21,Default,KYOTARO,0000,0000,0000,,U-Under these circumstances?!
+Dialogue: 0,0:17:45.62,0:17:49.15,Default,SENSEI,0000,0000,0000,,Were you planning to shoot \Nme dead with that bow?
+Dialogue: 0,0:17:51.46,0:17:54.02,Default,SENSEI,0000,0000,0000,,Such a dandy plan.
+Dialogue: 0,0:17:55.15,0:17:59.92,Default,SENSEI,0000,0000,0000,,Make sure you aim right here.
+Dialogue: 0,0:18:04.47,0:18:06.70,Default,KYOTARO,0000,0000,0000,,He's... He's...
+Dialogue: 0,0:18:07.25,0:18:10.06,Default,KYOTARO,0000,0000,0000,,He's a pervert!
+Dialogue: 0,0:18:11.99,0:18:16.11,Default,SENSEI,0000,0000,0000,,Good grief. They were liars to the end.
+Dialogue: 0,0:18:17.78,0:18:19.32,Default,NIR,0000,0000,0000,,H-Hey!
+Dialogue: 0,0:18:19.67,0:18:22.85,Default,NIR,0000,0000,0000,,Are you a hero?
+Dialogue: 0,0:18:22.85,0:18:24.51,Default,SENSEI,0000,0000,0000,,A hero?
+Dialogue: 0,0:18:25.29,0:18:28.30,Default,SENSEI,0000,0000,0000,,I'm nothing so grand.
+Dialogue: 0,0:18:35.66,0:18:37.07,Default,SENSEI,0000,0000,0000,,As it should be.
+Dialogue: 0,0:18:37.07,0:18:38.92,Default,NIR,0000,0000,0000,,Wh-What?
+Dialogue: 0,0:18:40.74,0:18:45.36,Default,SENSEI,0000,0000,0000,,Adults are youths who have been betrayed.
+Dialogue: 0,0:18:46.27,0:18:49.30,Default,SENSEI,0000,0000,0000,,But you're still a child.
+Dialogue: 0,0:18:50.56,0:18:53.69,Default,SENSEI,0000,0000,0000,,You're not ready to become an adult yet.
+Dialogue: 0,0:18:54.98,0:18:56.28,Default,SENSEI,0000,0000,0000,,For now,
+Dialogue: 0,0:18:57.04,0:18:59.85,Default,SENSEI,0000,0000,0000,,that's the look you should have in your eyes.
+Dialogue: 0,0:19:06.13,0:19:07.08,Default,NIR,0000,0000,0000,,Huh?
+Dialogue: 0,0:19:07.44,0:19:10.70,Default,NIR,0000,0000,0000,,Hey, wait! You're not going to untie me?!
+Dialogue: 0,0:19:16.61,0:19:20.96,Default,ANNETTE,0000,0000,0000,,Come. Let's head straight to Grün.
+Dialogue: 0,0:19:20.96,0:19:23.55,Default,TAMA,0000,0000,0000,,Huh? Sensei, did you not get enough sleep?
+Dialogue: 0,0:19:24.30,0:19:27.23,Default,ANNETTE,0000,0000,0000,,Come to think of it, \Nwhere did you go last night?
+Dialogue: 0,0:19:28.76,0:19:31.68,Default,ANNETTE,0000,0000,0000,,What? Were you with a woman?
+Dialogue: 0,0:19:31.68,0:19:34.03,Default,SENSEI,0000,0000,0000,,I had a truly delightful night.
+Dialogue: 0,0:19:34.03,0:19:35.40,Default,ANNETTE,0000,0000,0000,,"Delightful"?!
+Dialogue: 0,0:19:35.40,0:19:37.40,Default,ANNETTE,0000,0000,0000,,What did you do, Sensei?!
+Dialogue: 0,0:19:37.40,0:19:40.85,Default,ANNETTE,0000,0000,0000,,Please tell me, Sensei!
+Dialogue: 0,0:19:40.85,0:19:42.36,Default,TAMA,0000,0000,0000,,Now, now...
+Dialogue: 0,0:19:42.36,0:19:44.83,Default,NIR,0000,0000,0000,,Whatever. Let's get moving.
+Dialogue: 0,0:19:46.35,0:19:47.30,Default,NIR,0000,0000,0000,,Hey.
+Dialogue: 0,0:19:47.30,0:19:49.91,Default,TAMA,0000,0000,0000,,There you are, Big Mouth Nir!
+Dialogue: 0,0:19:50.17,0:19:52.84,Default,TAMA,0000,0000,0000,,You liar! Give us back our money!
+Dialogue: 0,0:19:52.84,0:19:54.10,Default,ANNETTE,0000,0000,0000,,Now, now...
+Dialogue: 0,0:19:54.10,0:19:57.43,Default,NIR,0000,0000,0000,,No way. I didn't lie to you.
+Dialogue: 0,0:19:57.43,0:19:58.04,Default,TAMA,0000,0000,0000,,What?!
+Dialogue: 0,0:19:59.05,0:20:03.26,Default,NIR,0000,0000,0000,,Didn't I say I'd introduce \Nyou to a valiant warrior?
+Dialogue: 0,0:20:04.11,0:20:05.12,Default,ANNETTE,0000,0000,0000,,Huh?
+Dialogue: 0,0:20:05.12,0:20:08.20,Default,TAMA,0000,0000,0000,,Y-You can't mean...
+Dialogue: 0,0:20:08.97,0:20:12.98,Menu-9-words-white,SIGN,0000,0000,0000,,{\fs11\fad(700,1)\an5\pos(139,41)}Trainee Swordsman Nir joined the party.
+Dialogue: 0,0:21:47.77,0:21:50.88,Italics-Top,SYSTEM,0000,0000,0000,,Landmark Castle Grün discovered.
+Dialogue: 0,0:21:50.88,0:21:53.90,Italics-Top,SYSTEM,0000,0000,0000,,Sensei has gained five experience points.
+Dialogue: 0,0:21:55.66,0:21:56.86,Default,SENSEI,0000,0000,0000,,I want to die.
+Dialogue: 0,0:21:56.86,0:21:59.31,Default,NIR,0000,0000,0000,,Huh?! What brought that on?
+Dialogue: 0,0:21:59.31,0:22:01.29,Default,NIR,0000,0000,0000,,Did something painful happen to you?
+Dialogue: 0,0:22:01.86,0:22:05.00,Default,SENSEI,0000,0000,0000,,There isn't a day when living isn't painful.
+Dialogue: 0,0:22:05.00,0:22:09.08,Default,NIR,0000,0000,0000,,B-Bad news! Sensei says he wants to die!
+Dialogue: 0,0:22:09.08,0:22:12.38,Default,TAMA,0000,0000,0000,,Uh-huh. Anyway, the weather sure is nice today.
+Dialogue: 0,0:22:12.38,0:22:14.59,Default,NIR,0000,0000,0000,,Huh? What kind of reaction is that?!
+Dialogue: 0,0:22:14.59,0:22:17.37,Default,TAMA,0000,0000,0000,,More importantly, Nir, it's \Nabout time you swapped with me.
+Dialogue: 0,0:22:17.37,0:22:19.06,Default,NIR,0000,0000,0000,,What? No way.
+Dialogue: 0,0:22:19.43,0:22:22.43,Default,TAMA,0000,0000,0000,,How long are you going to make \Na lady drag this coffin?
+Dialogue: 0,0:22:22.43,0:22:24.66,Default,TAMA,0000,0000,0000,,You're a valiant warrior, aren't you?
+Dialogue: 0,0:22:24.66,0:22:26.11,Default,NIR,0000,0000,0000,,Aw, man.
+Dialogue: 0,0:22:29.29,0:22:33.34,Default,ANNETTE,0000,0000,0000,,Tama, Nia, Sensei. I see our destination.
+Dialogue: 0,0:22:33.91,0:22:37.74,Default,ANNETTE,0000,0000,0000,,That is Tama's homeland, the city of Grün.
+Dialogue: 0,0:22:44.13,0:22:46.45,Default,TAMA,0000,0000,0000,,I haven't been back in ages!
+Dialogue: 0,0:22:46.45,0:22:48.44,Default,TAMA,0000,0000,0000,,I wonder how everyone's doing!
+Dialogue: 0,0:22:48.44,0:22:49.21,Default,ANNETTE,0000,0000,0000,,Tama...
+Dialogue: 0,0:22:49.21,0:22:51.94,Default,ANNETTE,0000,0000,0000,,There seems to be an inspection checkpoint.
+Dialogue: 0,0:22:51.94,0:22:54.48,Default,TAMA,0000,0000,0000,,I'll get us through.
+Dialogue: 0,0:22:54.48,0:22:57.38,Default,TAMA,0000,0000,0000,,I'm actually a bit famous around here.
+Dialogue: 0,0:23:01.90,0:23:02.78,Default,TAMA,0000,0000,0000,,Huh?
+Dialogue: 0,0:23:02.78,0:23:06.36,Default,GUARD,0000,0000,0000,,Don't try to resist! \NYou're all under arrest!
+Dialogue: 0,0:23:06.75,0:23:09.43,Default,NIR,0000,0000,0000,,Famous, huh?
+Dialogue: 0,0:23:09.43,0:23:11.09,Default,TAMA,0000,0000,0000,,H-Huh?
+Dialogue: 0,0:23:11.89,0:23:13.29,Default,SENSEI,0000,0000,0000,,Under arrest?
+Dialogue: 0,0:23:14.94,0:23:21.16,Default,ANNETTE,0000,0000,0000,,Let us out! We haven't done anything!
+Dialogue: 0,0:23:21.16,0:23:26.13,Default,ANNETTE,0000,0000,0000,,Oh, gods! Please save us!
+Dialogue: 0,0:23:30.48,0:23:32.17,Default,ANNETTE,0000,0000,0000,,There are no gods...
+Dialogue: 0,0:23:32.17,0:23:33.60,Default,NIR,0000,0000,0000,,Which is it?
+Dialogue: 0,0:23:34.75,0:23:37.65,Default,ANNETTE,0000,0000,0000,,Save us, gods...
+Dialogue: 0,0:23:37.65,0:23:39.85,Default,ANNETTE,0000,0000,0000,,There are no gods...
+
+ 

@@ -1,0 +1,81 @@
+[Script Info]
+Title: English (US)
+Original Script: kadokawapictures  [http://www.crunchyroll.com/user/kadokawapictures]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Default-Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: DefaultLow,Trebuchet MS,24,&H00FFFFFF,&H0000FFFF,&H00000000,&H7F404040,-1,0,0,0,100,100,0,0,1,2,1,2,0020,0020,0010,0
+Style: Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Italics-Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Flashback,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Flashback_Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Narration,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000050,&H00000050,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Flashback - Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Flashback_Italics - Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Show Title,Times New Roman,25,&H00000000,&H0000FFFF,&HFFFFFFFF,&H00EFE8D1,-1,0,0,0,100,100,0,0,1,0,0,5,0020,0035,0030,0
+Style: Ep Title,Georgia,18,&H14EEFDFF,&H008B3081,&H287688B3,&H8D2552C4,-1,0,0,0,95,100,0,0,1,1,1,2,0020,0290,0019,0
+Style: Eyecatch-No,Times New Roman,26,&H0004141A,&H008B3081,&H00C0D1D5,&H20000000,-1,0,0,0,95,100,0,0,1,2,0,8,0030,0030,0030,0
+Style: Eyecatch-small,Times New Roman,18,&H0004141A,&H008B3081,&H00C0D1D5,&H20000000,0,0,0,0,95,100,0,0,1,2,0,2,0030,0030,0030,0
+Style: White-Standard,Arial,25,&H00FFFFFF,&H0000FFFF,&H30000000,&H79000000,-1,0,0,0,100,100,0,0,1,1,1,2,0020,0020,0070,0
+Style: Black-Standard,Arial,15,&H00000000,&H0000FFFF,&HADDFECE6,&H9A000000,0,0,0,0,100,100,0,0,1,0,0,8,0020,0020,0020,0
+Style: Generic,Arial,24,&H14000000,&H008B3081,&H28FFFFFF,&H20000000,-1,0,0,0,100,100,1,0,1,2,0,8,0020,0020,0115,0
+Style: OS,Arial,18,&H00FFFFFF,&H0000FFFF,&H00000000,&H7F404040,-1,0,0,0,100,100,0,0,1,2,1,8,0001,0001,0015,0
+Style: Poetry,Georgia,30,&H00313023,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,3,0030,0030,0030,1
+Style: Menu-7-BOX,Times New Roman,12,&H00292A26,&H0000FFFF,&H00FFFFFF,&H7FFFFFFF,-1,0,0,0,100,110,0,0,3,0,0,7,0024,0020,0020,0
+Style: Menu-7-words-white,Arial,14,&H00F8F1F2,&H0000FFFF,&H2B382F1E,&H7F404040,-1,0,0,0,95,120,0,0,1,0,0,7,0030,0030,0030,0
+Style: Menu-7-words-red,Arial,14,&H003324BA,&H0000FFFF,&H2B382F1E,&H7F404040,-1,0,0,0,95,120,0,0,1,0,0,7,0030,0030,0030,0
+Style: Menu-8-words-white,Arial,14,&H00F8F1F2,&H0000FFFF,&H2B382F1E,&H7F404040,-1,0,0,0,95,120,0,0,1,0,0,8,0030,0030,0030,0
+Style: Menu-9-words-white,Arial,14,&H00F8F1F2,&H0000FFFF,&H2B382F1E,&H7F404040,-1,0,0,0,95,120,0,0,1,0,0,9,0030,0030,0030,0
+Style: Menu-1-BOX,Times New Roman,12,&H2C382F1E,&H0000FFFF,&H2B382F1E,&H7F404040,-1,0,0,0,100,110,0,0,3,4,0,1,0020,0020,0060,0
+Style: Location-boxed,Arial,14,&H0074D8F5,&H0000FFFF,&H002A2255,&H7F404040,-1,0,0,0,95,120,0,0,3,2,0,8,0030,0030,0030,0
+Style: Location,Arial,14,&H0074D8F5,&H0000FFFF,&H002A2255,&H7F404040,-1,0,0,0,95,120,0,0,1,0,0,8,0030,0030,0030,0
+Style: River,Georgia,30,&H184C4D46,&H000000FF,&H1B8B9493,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,9,0030,0030,0030,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 1,0:00:01.81,0:00:03.77,Menu-7-words-white,SIGN,0000,0000,0000,,{\fad(520,400)\fs24\an2\pos(320,285)\bord2\c&H262B2A&\1a&H00&\\3c&HFFFFFF&}Zauberberg
+Dialogue: 0,0:00:01.85,0:00:03.77,Menu-7-BOX,Scroll,0000,0000,0000,,{\bord0\p1\fad(500,500)\c&H262B2A&\1a&H00&\pos(208,253)}m 0 0 l 220 0 220 35 0 35
+Dialogue: 0,0:00:05.31,0:00:08.44,Generic,SIGN,0000,0000,0000,,{\fad(500,1000)\fs18\pos(195,295)\3a&H45&}Sontag
+Dialogue: 1,0:00:05.31,0:00:08.44,Generic,SIGN,0000,0000,0000,,{\fad(500,1000)\fs18\pos(453,295)\3a&H45&}Region
+Dialogue: 0,0:00:11.82,0:00:14.20,Generic,SIGN,0000,0000,0000,,{\fad(400,1)\fs12\c&H58DFEF&\bord0\pos(320,258)}Papal               State\N\N\N\N\NWeiß Cathedral
+Dialogue: 0,0:01:32.36,0:01:36.99,Location-boxed,SIGN,0000,0000,0000,,{\fs12\fscx120\c&H163143&\3c&H163143&\pos(500,48)}Sontag Region\NWeiß Cathedral\NCardinal Miller
+Dialogue: 1,0:01:32.36,0:01:36.99,Location-boxed,SIGN,0000,0000,0000,,{\fs12\c&H58DFEF&\\3c&H163143&\pos(510,48)}Sontag Region\NWeiß Cathedral\NCardinal Miller
+Dialogue: 0,0:02:58.91,0:03:02.41,Show Title,,0000,0000,0000,,{\fad(200,1)\clip(35,150,96,220)\t(22,2200,\clip(35,150,545,220))}No Longer Allowed               in Another World
+Dialogue: 0,0:03:02.41,0:03:03.71,Show Title,,0000,0000,0000,,[ No Longer Allowed               in Another World ]
+Dialogue: 0,0:03:03.71,0:03:06.96,Show Title,,0000,0000,0000,,[ No Longer Allowed               in {\c&H263CCF&}Another{\c&H000000&} World ]
+Dialogue: 0,0:03:51.96,0:03:59.38,Location-boxed,SIGN,0000,0000,0000,,{\fad(250,1)\fs15\c&H58DFEF&\3c&H0A1C4F&\pos(524.015,248.825)}Deanstark Region\NErsten Temple\NBishop Aria
+Dialogue: 0,0:04:23.32,0:04:26.74,Location-boxed,SIGN,0000,0000,0000,,{\fad(350,1)\fs16\c&H58DFEF&\3c&H444A10&\pos(126.409,61.007)}Mittwoch Region\NVierten Temple\NArchbishop Elton
+Dialogue: 0,0:04:49.35,0:04:51.52,Location-boxed,SIGN,0000,0000,0000,,{\fad(300,1)\fs16\c&H58DFEF&\3c&H272D36&\pos(503.015,241.581)}Samstag Region\NDritten Temple\NBishop Wolff
+Dialogue: 0,0:05:12.45,0:05:14.91,Location-boxed,SIGN,0000,0000,0000,,{\fs15\fscx110\c&H2EA334&\3c&H2EA334&\pos(150.409,259.392)}Donnerstag Region\NZweiden Temple\NBishop Ysha
+Dialogue: 1,0:05:12.45,0:05:14.91,Location-boxed,SIGN,0000,0000,0000,,{\fs15\c&H58DFEF&\3c&H2EA334&\pos(150.409,259.392)}Donnerstag Region\NZweiden Temple\NBishop Ysha
+Dialogue: 0,0:10:46.38,0:10:50.27,Eyecatch-No,TITLE,0000,0000,0000,,{\fad(800,200)}No Longer Allowed in Another World
+Dialogue: 0,0:10:46.89,0:10:50.27,Eyecatch-small,SIGN,0000,0000,0000,,{\fad(700,200)\pos(350,239)}I Am Someone\N Who Wishes \Nto Die, Not \Na Corpse \NThat's Already \NDead
+Dialogue: 0,0:10:50.27,0:10:51.10,Eyecatch-small,SIGN,0000,0000,0000,,{\fad(700,1)\c&HF4FF3F&\3c&HB87D26&\3a&H23&\pos(350,239)}I Am Someone\N Who Wishes \Nto Die, Not \Na Corpse \NThat's Already \NDead
+Dialogue: 0,0:10:50.27,0:10:51.14,Eyecatch-No,TITLE,0000,0000,0000,,{\fad(600,1)\c&HF4FF3F&\3c&HB87D26&\3a&H23&}No Longer Allowed in Another World
+Dialogue: 0,0:10:51.10,0:10:51.14,Eyecatch-small,SIGN,0000,0000,0000,,{\c&HF4FF3F&\3c&HB87D26&\3a&H23&\pos(350,239)\clip(m 287 187 l 331 199 331 214 348 222 362 208 367 196 484 201 416 244 289 246)}I Am Someone\N Who Wishes \Nto Die, Not \Na Corpse \NThat's Already \NDead
+Dialogue: 0,0:10:51.14,0:10:51.18,Eyecatch-No,TITLE,0000,0000,0000,,{\c&HF4FF3F&\3c&HB87D26&\3a&H23&\clip(m 107 17 l 512 17 438 82 107 74)}No Longer Allowed in Another World
+Dialogue: 0,0:10:51.14,0:10:51.18,Eyecatch-small,SIGN,0000,0000,0000,,{\c&HF4FF3F&\3c&HB87D26&\3a&H23&\pos(350,239)\clip(m 292 191 l 316 196 321 229 362 239 376 212 367 196 411 198 416 244 289 246)}I Am Someone\N Who Wishes \Nto Die, Not \Na Corpse \NThat's Already \NDead
+Dialogue: 0,0:10:51.19,0:10:51.23,Eyecatch-No,TITLE,0000,0000,0000,,{\c&HF4FF3F&\3c&HB87D26&\3a&H23&\clip(m 107 17 l 471 18 438 82 412 82 365 24 306 29 287 78 107 74)}No Longer Allowed in Another World
+Dialogue: 0,0:10:51.23,0:10:51.31,Eyecatch-No,TITLE,0000,0000,0000,,{\c&HF4FF3F&\3c&HB87D26&\3a&H23&\clip(120,13,264,66)}No Longer Allowed in Another World
+Dialogue: 0,0:10:51.31,0:10:51.35,Eyecatch-No,TITLE,0000,0000,0000,,{\c&HF4FF3F&\3c&HB87D26&\3a&H23&\clip(102,5,222,72)}No Longer Allowed in Another World
+Dialogue: 0,0:11:01.17,0:11:09.21,Generic,NIR,0000,0000,0000,,{\pos(256,64)\fs20\3c&HDFDFE0&}HERO
+Dialogue: 0,0:16:55.91,0:16:59.12,Menu-7-BOX,SIGN,0000,0000,0000,,{\bord0\p1)\c&H0F1931&\pos(527.667,254.222)}m 0 0 l 90 0 90 20 0 20
+Dialogue: 0,0:16:55.91,0:16:59.12,Menu-7-words-white,SIGN,0000,0000,0000,,{\pos(532,256)\c&HF8F1F2&\1a&H27&}Other Worlder
+Dialogue: 0,0:17:05.71,0:17:11.80,Menu-7-words-white,SIGN BOTTOM,0000,0000,0000,,{\fs9\pos(310.178,295.111)}For Commercial Use\NCalmotin\NSedative
+Dialogue: 0,0:20:08.97,0:20:12.98,Menu-9-words-white,SIGN,0000,0000,0000,,{\fs11\fad(700,1)\an5\pos(139,41)}Trainee Swordsman Nir joined the party.
+
+ 
